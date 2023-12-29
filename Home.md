@@ -1,2 +1,2 @@
 ## Welcome to my cmDiss wiki!
-[Datenschutzerklärung](https://github.com/alphaOmegaOnGithub/cmDiss/blob/main/Datenschutzerkl%C3%A4rung%20f%C3%BCr%20den%20Onlineantrag%20-%20Beh%C3%B6rden-Serviceportal_files/Datenschutzerkl%C3%A4rung%20f%C3%BCr%20den%20Onlineantrag%20-%20Beh%C3%B6rden-Serviceportal.htm)
+[Datenschutzerklärung](https://github.com/alphaOmegaOnGithub/cmDiss/tree/91bc07426d48137cbafda0a629c9473144f4eedb/Datenschutzerkl%C3%A4rung%20f%C3%BCr%20den%20Onlineantrag%20-%20Beh%C3%B6rden-Serviceportal_files)
